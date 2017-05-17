@@ -26,3 +26,7 @@
 
 1. [Camon Murcia](https://vimeo.com/39829002)
 2. [Git Introduccion - Scott Chacon]
+
+## Cursos ##
+
+1. [Aprende Git](https://github.com/oslugr/curso-git)
